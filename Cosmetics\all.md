@@ -1,4 +1,4 @@
-# Example Methods <br> |->**Fortnite.Cosmetics(lang)**
+# Example Methods <br> └**Fortnite.Cosmetics(lang)**
 * lang [String] - Language -> `"en"`
 
 
