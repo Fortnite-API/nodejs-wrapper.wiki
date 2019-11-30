@@ -2,8 +2,6 @@
 # Example Methods <br> └ **Fortnite.Language()**
 
 
-***
-
 ```JavaScript
 Fortnite.Language()
 .then(res => {
