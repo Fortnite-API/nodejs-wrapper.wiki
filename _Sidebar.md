@@ -1,30 +1,30 @@
 **Wiki**
 
-* [HOME](https://github.com/Fortnite-API/nodejs-wrapper/wiki/)
+* **[HOME](https://github.com/Fortnite-API/nodejs-wrapper/wiki/)**
 
 **Config**
-* SOON
+* **SOON**
 
 **Shop**
-* SOON
+* **SOON**
 
 **Creator Code**
-* SOON
-* SOON
-* SOON
+* **SOON**
+* **SOON**
+* **SOON**
 
 **Cosmetics**
-* SOON
-* [Cosmetics/id](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Cid)
+* **[Cosmetics/all](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Call)**
+* **[Cosmetics/id](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Cid)**
 
-***
+<br>
 
-* SOON
-* SOON
-* SOON
-* SOON
+* **SOON**
+* **SOON**
+* **SOON**
+* **SOON**
 
 **News**
-* SOON
-* SOON
-* SOON
+* **SOON**
+* **SOON**
+* **SOON**
