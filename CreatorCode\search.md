@@ -1,4 +1,4 @@
-# Example Methods <br> └ **Fortnite.CreatorCodeSearch(query)**
+# Example Methods <br> └ **Fortnite.CreatorCodeSearch(slug)**
 * slug [String] - slug-> `"example"` (Required)
 
 
