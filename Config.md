@@ -28,13 +28,13 @@ const config = {
   language: "en"
 }
 
-var fortnite = new FortniteAPI(config);
+var Fortnite = new FortniteAPI(config);
 ```
 
 # Try it !
 
 ```JavaScript
-fortnite.Shop()
+Fortnite.Shop()
 .then(res => {
   console.log(res);
 }).catch(err => {
