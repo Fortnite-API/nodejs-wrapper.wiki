@@ -7,9 +7,9 @@
 * **Shop**
 
 **Creator Code**
-* **CreatorCode**
-* **CreatorCode/search**
-* **CreatorCode/search/all**
+* **[CreatorCode](https://github.com/Fortnite-API/nodejs-wrapper/wiki/CreatorCode)**
+* **[CreatorCode/search](https://github.com/Fortnite-API/nodejs-wrapper/wiki/CreatorCode%5Csearch)**
+* **[CreatorCode/search](https://github.com/Fortnite-API/nodejs-wrapper/wiki/CreatorCode%5Csearch%5Call)**
 
 **Cosmetics**
 * **[Cosmetics/all](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Call)**
