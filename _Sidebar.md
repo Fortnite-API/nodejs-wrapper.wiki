@@ -1,7 +1,7 @@
 # *Wiki*<br> ![FortniteAPI.js](https://i.imgur.com/38Vs4w5.png)
 
 **Config**
-* **Config**
+* **[Config](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Config)**
 
 **Shop**
 * **[Shop](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Shop)**
@@ -22,7 +22,7 @@
 * **[Cosmetics/search/ids](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Csearch%5Cids)**
 
 **News**
-* **News**
-* **News/br**
-* **News/stw**
-* **News/creative**
+* **[News/all](https://github.com/Fortnite-API/nodejs-wrapper/wiki/News%5Call)**
+* **[News/br](https://github.com/Fortnite-API/nodejs-wrapper/wiki/News%5Cbr)**
+* **[News/stw](https://github.com/Fortnite-API/nodejs-wrapper/wiki/News%5Cstw)**
+* **[News/creative](https://github.com/Fortnite-API/nodejs-wrapper/wiki/News%5Ccreative)**
