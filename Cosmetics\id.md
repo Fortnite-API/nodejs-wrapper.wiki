@@ -1,4 +1,4 @@
-# Example Methods <br> └**Fortnite.CosmeticsId(id,lang)**
+# Example Methods <br> └ **Fortnite.CosmeticsId(id,lang)**
 * id [String] - ID  -> `"CID_398_Athena_Commando_M_TreasureHunterFashion"`
 * lang [String] - Language -> `"en"`
 
