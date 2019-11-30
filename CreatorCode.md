@@ -1,11 +1,11 @@
 # Example Methods <br> └ **Fortnite.CreatorCode(query)**
-* slug [String] - slug-> `"TFUE"` (Required)
+* slug [String] - slug-> `"example"` (Required)
 
 
 ***
 
 ```JavaScript
-Fortnite.CreatorCode("TFUE")
+Fortnite.CreatorCode("example")
 .then(res => {
   console.log(res);
 }).catch(err => {
@@ -19,9 +19,9 @@ Fortnite.CreatorCode("TFUE")
 {
   "status":200,
   "data":{
-    "id":"cc2b2f7599ad4ef49d4e4be532cbb021",
-    "slug":"tfue",
-    "displayName":"ScuffedName Tfue",
+    "id":"239593b6bbaf41f28475685f5d0b72d8",
+    "slug":"example",
+    "displayName":"ΕXΑMPLΕ",
     "status":"ACTIVE",
     "verified":false
   }
