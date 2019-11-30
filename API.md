@@ -2,7 +2,6 @@
 # Example Methods <br> └ **Fortnite.API()**
 
 
-***
 
 ```JavaScript
 Fortnite.API()
