@@ -11,7 +11,7 @@ var query = {
   language:"en"
 };
 
-Fortnite.CosmeticsSearch(query)
+Fortnite.CreatorCodeSearchAll(query)
 .then(res => {
   console.log(res);
 }).catch(err => {
