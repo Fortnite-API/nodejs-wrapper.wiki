@@ -3,6 +3,10 @@
 **Config**
 * **[Config](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Config)**
 
+**Other**
+* **[Language](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Language)**
+* **[API](https://github.com/Fortnite-API/nodejs-wrapper/wiki/API)**
+
 **Shop**
 * **[Shop](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Shop)**
 
