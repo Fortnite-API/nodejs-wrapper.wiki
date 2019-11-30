@@ -1,11 +1,11 @@
-# Example Methods <br> └ **Fortnite.CreatorCode(query)**
+# Example Methods <br> └ **Fortnite.CreatorCodeSearchAll(query)**
 * slug [String] - slug-> `"example"` (Required)
 
 
 ***
 
 ```JavaScript
-Fortnite.CreatorCode("example")
+Fortnite.CreatorCodeSearchAll("example")
 .then(res => {
   console.log(res);
 }).catch(err => {
