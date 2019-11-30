@@ -15,7 +15,7 @@
 
 **Cosmetics**
 * SOON
-* SOON
+* [Cosmetics/id](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Cid)
 
 ***
 
