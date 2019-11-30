@@ -4,7 +4,7 @@
 * **Config**
 
 **Shop**
-* **Shop**
+* **[Shop](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Shop)**
 
 **Creator Code**
 * **[CreatorCode](https://github.com/Fortnite-API/nodejs-wrapper/wiki/CreatorCode)**
