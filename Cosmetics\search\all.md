@@ -1,0 +1,324 @@
+# Example Methods <br> └ **Fortnite.CosmeticsSearchAll(query)**
+* query [String] - query -> `All query -> https://Fortnite-api.com/documentation` (Required)
+
+
+***
+
+```JavaScript
+var query = {
+  matchMethod: "contains",
+  name: "Dab",
+  language:"en"
+};
+
+Fortnite.CosmeticsSearch(query)
+.then(res => {
+  console.log(res);
+}).catch(err => {
+  console.log(err);
+});
+```
+
+# Result
+
+```JSON 
+{ 
+  "status":200,
+  "data":[ 
+    { 
+      "id":"eid_dab",
+      "type":"emote",
+      "backendType":"AthenaDance",
+      "rarity":"rare",
+      "displayRarity":"Rare",
+      "backendRarity":"EFortRarity::Rare",
+      "name":"Dab",
+      "shortDescription":"Emote",
+      "description":"Express yourself on the battlefield.",
+      "set":null,
+      "setText":null,
+      "series":null,
+      "backendSeries":null,
+      "images":{ 
+        "smallIcon":{ 
+          "hash":"92531318b60145d8991c493e68189f74",
+          "url":"https://fortnite-api.com/image/eid_dab/smallicon.png"
+        },
+        "icon":{ 
+          "hash":"9d5f8f6f396737ac94b360c796f662a8",
+          "url":"https://fortnite-api.com/image/eid_dab/icon.png"
+        },
+        "featured":null,
+        "background":null,
+        "coverArt":null,
+        "decal":null
+      },
+      "variants":null,
+      "gameplayTags":[ 
+        "Cosmetics.EmoteType.Dance",
+        "Cosmetics.Source.ItemShop",
+        "Cosmetics.Filter.Season.1"
+      ],
+      "displayAssetPath":null,
+      "definition":null,
+      "requiredItemId":null,
+      "builtInEmoteId":null,
+      "path":"FortniteGame/Content/Athena/Items/Cosmetics/Dances/EID_Dab",
+      "lastUpdate":"2019-11-20T12:49:45Z",
+      "added":"2019-11-20T12:49:45Z"
+    },
+    { 
+      "id":"eid_deepdab",
+      "type":"emote",
+      "backendType":"AthenaDance",
+      "rarity":"uncommon",
+      "displayRarity":"Uncommon",
+      "backendRarity":"EFortRarity::Uncommon",
+      "name":"Deep Dab",
+      "shortDescription":"Emote",
+      "description":"Bring 'em down to your level.",
+      "set":null,
+      "setText":null,
+      "series":null,
+      "backendSeries":null,
+      "images":{ 
+        "smallIcon":{ 
+          "hash":"3e52de83c4b78a0d33d62804e05e442f",
+          "url":"https://fortnite-api.com/image/eid_deepdab/smallicon.png"
+        },
+        "icon":{ 
+          "hash":"dd933b08ecf31e9a7e73797263fad7c7",
+          "url":"https://fortnite-api.com/image/eid_deepdab/icon.png"
+        },
+        "featured":null,
+        "background":null,
+        "coverArt":null,
+        "decal":null
+      },
+      "variants":null,
+      "gameplayTags":[ 
+        "Cosmetics.EmoteType.Dance",
+        "Cosmetics.Source.ItemShop",
+        "Cosmetics.Filter.Season.9"
+      ],
+      "displayAssetPath":null,
+      "definition":null,
+      "requiredItemId":null,
+      "builtInEmoteId":null,
+      "path":"FortniteGame/Content/Athena/Items/Cosmetics/Dances/EID_DeepDab",
+      "lastUpdate":"2019-11-20T12:49:45Z",
+      "added":"2019-11-20T12:49:45Z"
+    },
+    { 
+      "id":"eid_handstandlegdab",
+      "type":"emote",
+      "backendType":"AthenaDance",
+      "rarity":"uncommon",
+      "displayRarity":"Uncommon",
+      "backendRarity":"EFortRarity::Uncommon",
+      "name":"Dabstand",
+      "shortDescription":"Emote",
+      "description":"Get a leg up on the competition.",
+      "set":null,
+      "setText":null,
+      "series":null,
+      "backendSeries":null,
+      "images":{ 
+        "smallIcon":{ 
+          "hash":"2bbde3bd760dab16331f802e9aefcff9",
+          "url":"https://fortnite-api.com/image/eid_handstandlegdab/smallicon.png"
+        },
+        "icon":{ 
+          "hash":"bc835bf747c7480452bbc54311840a39",
+          "url":"https://fortnite-api.com/image/eid_handstandlegdab/icon.png"
+        },
+        "featured":null,
+        "background":null,
+        "coverArt":null,
+        "decal":null
+      },
+      "variants":null,
+      "gameplayTags":[ 
+        "Cosmetics.EmoteType.Dance",
+        "Cosmetics.Source.Season10.BattlePass.Paid",
+        "Cosmetics.Filter.Season.10"
+      ],
+      "displayAssetPath":null,
+      "definition":null,
+      "requiredItemId":null,
+      "builtInEmoteId":null,
+      "path":"FortniteGame/Content/Athena/Items/Cosmetics/Dances/EID_HandstandLegDab",
+      "lastUpdate":"2019-11-20T12:49:44Z",
+      "added":"2019-11-20T12:49:44Z"
+    },
+    { 
+      "id":"eid_infinitedab",
+      "type":"emote",
+      "backendType":"AthenaDance",
+      "rarity":"rare",
+      "displayRarity":"Rare",
+      "backendRarity":"EFortRarity::Rare",
+      "name":"Infinite Dab",
+      "shortDescription":"Emote",
+      "description":"Can't stop, won't stop.",
+      "set":null,
+      "setText":null,
+      "series":null,
+      "backendSeries":null,
+      "images":{ 
+        "smallIcon":{ 
+          "hash":"86efe992d01ac8cee62b925b74bd25c3",
+          "url":"https://fortnite-api.com/image/eid_infinitedab/smallicon.png"
+        },
+        "icon":{ 
+          "hash":"9ae30e984e44fabce39d6784a2314d4e",
+          "url":"https://fortnite-api.com/image/eid_infinitedab/icon.png"
+        },
+        "featured":null,
+        "background":null,
+        "coverArt":null,
+        "decal":null
+      },
+      "variants":null,
+      "gameplayTags":[ 
+        "Cosmetics.EmoteType.Dance",
+        "Cosmetics.Source.ItemShop",
+        "Cosmetics.Filter.Season.4"
+      ],
+      "displayAssetPath":null,
+      "definition":null,
+      "requiredItemId":null,
+      "builtInEmoteId":null,
+      "path":"FortniteGame/Content/Athena/Items/Cosmetics/Dances/EID_InfiniteDab",
+      "lastUpdate":"2019-11-20T12:48:10Z",
+      "added":"2019-11-20T12:48:10Z"
+    },
+    { 
+      "id":"eid_ostrichspin",
+      "type":"emote",
+      "backendType":"AthenaDance",
+      "rarity":"common",
+      "displayRarity":"Common",
+      "backendRarity":"EFortRarity::Common",
+      "name":"B.R.U.T.A.L. Dab",
+      "shortDescription":"Emote",
+      "description":"Mecha flex on 'em.",
+      "set":null,
+      "setText":null,
+      "series":null,
+      "backendSeries":null,
+      "images":{ 
+        "smallIcon":{ 
+          "hash":"5d399d9e4957c9c466696bda49c28b64",
+          "url":"https://fortnite-api.com/image/eid_ostrichspin/smallicon.png"
+        },
+        "icon":{ 
+          "hash":"c8287c174c03ecac1694cdf13d663fd7",
+          "url":"https://fortnite-api.com/image/eid_ostrichspin/icon.png"
+        },
+        "featured":null,
+        "background":null,
+        "coverArt":null,
+        "decal":null
+      },
+      "variants":null,
+      "gameplayTags":[ 
+        "Cosmetics.EmoteType.Dance",
+        "Cosmetics.Source.Contextual.InGame.Vehicle.Ostrich",
+        "Cosmetics.Filter.Season.10"
+      ],
+      "displayAssetPath":null,
+      "definition":null,
+      "requiredItemId":null,
+      "builtInEmoteId":null,
+      "path":"FortniteGame/Content/Athena/Items/Cosmetics/Dances/EID_OstrichSpin",
+      "lastUpdate":"2019-11-20T12:49:42Z",
+      "added":"2019-11-20T12:49:42Z"
+    },
+    { 
+      "id":"eid_stagebow",
+      "type":"emote",
+      "backendType":"AthenaDance",
+      "rarity":"uncommon",
+      "displayRarity":"Uncommon",
+      "backendRarity":"EFortRarity::Uncommon",
+      "name":"Gentleman's Dab",
+      "shortDescription":"Emote",
+      "description":"Salutations good sir!",
+      "set":null,
+      "setText":null,
+      "series":null,
+      "backendSeries":null,
+      "images":{ 
+        "smallIcon":{ 
+          "hash":"74eb12bf30bbba7d2878ab6fd8a14bca",
+          "url":"https://fortnite-api.com/image/eid_stagebow/smallicon.png"
+        },
+        "icon":{ 
+          "hash":"53ba0645d52f222abb0f41a6f942e1da",
+          "url":"https://fortnite-api.com/image/eid_stagebow/icon.png"
+        },
+        "featured":null,
+        "background":null,
+        "coverArt":null,
+        "decal":null
+      },
+      "variants":null,
+      "gameplayTags":[ 
+        "Cosmetics.EmoteType.Dance",
+        "Cosmetics.Source.Season5.BattlePass.Free",
+        "Cosmetics.Filter.Season.5"
+      ],
+      "displayAssetPath":null,
+      "definition":null,
+      "requiredItemId":null,
+      "builtInEmoteId":null,
+      "path":"FortniteGame/Content/Athena/Items/Cosmetics/Dances/EID_StageBow",
+      "lastUpdate":"2019-11-20T12:49:42Z",
+      "added":"2019-11-20T12:49:42Z"
+    },
+    { 
+      "id":"eid_wizard",
+      "type":"emote",
+      "backendType":"AthenaDance",
+      "rarity":"epic",
+      "displayRarity":"Epic",
+      "backendRarity":"EFortRarity::Epic",
+      "name":"Llamacadabra",
+      "shortDescription":"Emote",
+      "description":"Don't forget the magic word.",
+      "set":null,
+      "setText":null,
+      "series":null,
+      "backendSeries":null,
+      "images":{ 
+        "smallIcon":{ 
+          "hash":"e0156aecc27c2271bebf53aafb841201",
+          "url":"https://fortnite-api.com/image/eid_wizard/smallicon.png"
+        },
+        "icon":{ 
+          "hash":"50d5779e47ef97c68fbeec2e199bda96",
+          "url":"https://fortnite-api.com/image/eid_wizard/icon.png"
+        },
+        "featured":null,
+        "background":null,
+        "coverArt":null,
+        "decal":null
+      },
+      "variants":null,
+      "gameplayTags":[ 
+        "Cosmetics.EmoteType.Dance",
+        "Cosmetics.Source.ItemShop",
+        "Cosmetics.Filter.Season.6"
+      ],
+      "displayAssetPath":null,
+      "definition":null,
+      "requiredItemId":null,
+      "builtInEmoteId":null,
+      "path":"FortniteGame/Content/Athena/Items/Cosmetics/Dances/EID_Wizard",
+      "lastUpdate":"2019-11-20T12:49:41Z",
+      "added":"2019-11-20T12:49:41Z"
+    }
+  ]
+}
+```
