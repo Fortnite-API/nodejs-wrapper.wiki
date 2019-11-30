@@ -1,6 +1,6 @@
 # Example Methods <br> └ **Fortnite.CosmeticsId(id,lang)**
-* id [String] - ID  -> `"CID_398_Athena_Commando_M_TreasureHunterFashion"`
-* lang [String] - Language -> `"en"`
+* id [String] - ID  -> `"CID_398_Athena_Commando_M_TreasureHunterFashion"`(Required)
+* lang [String] - Language -> `"en"`(Optional)
 
 
 ***
