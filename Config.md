@@ -4,7 +4,7 @@ npm i fortnite-api-com --save
 `
 
 # Config
-`apikey` (Required)[soon]
+`apikey` (Required)
 
 **The API-Key are not yet available to know when it will be available please join the discord.**
 
