@@ -6,7 +6,7 @@ npm i fortnite-api-com --save
 # Config
 `apikey` (Required)
 
-**The API-Key are not yet available to know when it will be available please join the discord.**
+**The API-Key are available for more information join the discord.**
 
 <a href="https://discord.gg/AqzEcMm" target="_blank"><img src="https://img.shields.io/badge/dynamic/json.svg?style=flat-square&label=Join%20Fortnite-API&colorB=7289DA&url=https://discordapp.com/api/servers/445203868624748555/embed.json&query=$.members.length&suffix=%20Members%20online&logo=discord" alt="Join Fortnite-API"></a>
 
