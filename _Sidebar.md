@@ -6,6 +6,7 @@
 **Other**
 * **[Language](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Language)**
 * **[API](https://github.com/Fortnite-API/nodejs-wrapper/wiki/API)**
+* **[AES](https://github.com/Fortnite-API/nodejs-wrapper/wiki/AES)**
 
 **Shop**
 * **[Shop](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Shop)**
