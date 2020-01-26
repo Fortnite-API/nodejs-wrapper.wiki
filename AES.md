@@ -1,5 +1,5 @@
 
-# Example Methods <br> └ **Fortnite.API()**
+# Example Methods <br> └ **Fortnite.AES()**
 
 
 
