@@ -21,7 +21,7 @@ npm i fortnite-api-com --save
 ***
 
 ```JavaScript
-const FortniteAPI = require('fortniteapi-nodejs-wrapper');
+const FortniteAPI = require('fortnite-api-com');
 
 const config = {
   apikey: "API-Key",
