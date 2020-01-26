@@ -14,7 +14,7 @@ Fortnite.AES()
 
 # Result
 
-```JSON 
+```JSON
 {
   status: 200,
   data: {
