@@ -10,6 +10,7 @@
 
 **Shop**
 * **[Shop](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Shop)**
+* **[Shop/Combined](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Shop%5CCombined)**
 
 **Creator Code**
 * **[CreatorCode](https://github.com/Fortnite-API/nodejs-wrapper/wiki/CreatorCode)**
