@@ -4,9 +4,13 @@
 * **[Config](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Config)**
 
 **Other**
-* **[Language](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Language)**
 * **[API](https://github.com/Fortnite-API/nodejs-wrapper/wiki/API)**
+* **[Language](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Language)**
 * **[AES](https://github.com/Fortnite-API/nodejs-wrapper/wiki/AES)**
+
+**Banners**
+* **[Banners](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Banners)**
+* **[Banners/Colors](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Banners%5CColors)**
 
 **Shop**
 * **[Shop](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Shop)**
@@ -19,13 +23,16 @@
 
 **Cosmetics**
 * **[Cosmetics/all](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Call)**
-* **[Cosmetics/id](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Cid)**
+* **[Cosmetics/new](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Cnew)**
+
 
 <br>
 
 * **[Cosmetics/search](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Csearch)**
 * **[Cosmetics/search/all](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Csearch%5Call)**
+* **[Cosmetics/search/id](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Csearch%5Cid)**
 * **[Cosmetics/search/ids](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Csearch%5Cids)**
+
 
 **News**
 * **[News/all](https://github.com/Fortnite-API/nodejs-wrapper/wiki/News%5Call)**
