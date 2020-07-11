@@ -25,8 +25,9 @@ const FortniteAPI = require('fortnite-api-com');
 
 const config = {
   apikey: "API-Key",
-  language: "en"
-}
+  language: "en",
+  debug: true
+};
 
 var Fortnite = new FortniteAPI(config);
 ```
@@ -34,7 +35,7 @@ var Fortnite = new FortniteAPI(config);
 # Try it !
 
 ```JavaScript
-Fortnite.Shop()
+Fortnite.AES()
 .then(res => {
   console.log(res);
 }).catch(err => {
