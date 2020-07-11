@@ -24,10 +24,7 @@
 **Cosmetics**
 * **[Cosmetics/all](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Call)**
 * **[Cosmetics/new](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Cnew)**
-
-
 <br>
-
 * **[Cosmetics/search](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Csearch)**
 * **[Cosmetics/search/all](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Csearch%5Call)**
 * **[Cosmetics/search/id](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Cosmetics%5Csearch%5Cid)**
