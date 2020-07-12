@@ -16,11 +16,11 @@ Fortnite.AES()
 
 ```JSON
 {
-  "status": 200,
-  "data": {
-    "aes": "40aa2ed6fc28c429ca9e7795bdc6bc2a31e1b747571d4ae4b598943690cba264",
-    "build": "++Fortnite+Release-11.40-CL-11039906-Windows",
-    "lastUpdate": "2020-01-24T01:29:32.9115075Z"
-  }
+    "status": 200,
+    "data": {
+        "aes": "7f851d7e72c27cb0bfd76878e249801373dec3c40707af9a0c93fd7fc5153dbf",
+        "build": "++Fortnite+Release-13.20-CL-13777676-Windows",
+        "lastUpdate": "2020-06-30T06:09:01Z"
+    }
 }
 ```
