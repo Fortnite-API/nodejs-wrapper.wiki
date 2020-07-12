@@ -4,7 +4,7 @@
 
 
 ```JavaScript
-Fortnite.API()
+Fortnite.FortniteAPI()
 .then(res => {
   console.log(res);
 }).catch(err => {
