@@ -2,6 +2,7 @@
 
 **Config**
 * **[Config](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Config)**
+* **[Functions](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Functions)**
 
 **Other**
 * **[API](https://github.com/Fortnite-API/nodejs-wrapper/wiki/API)**
