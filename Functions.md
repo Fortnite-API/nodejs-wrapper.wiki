@@ -10,13 +10,6 @@ const config = {
 
 var Fortnite = new FortniteAPI(config);
 
-Fortnite.Parameters()
-.then(res => {
-  console.log(res);
-}).catch(err => {
-  console.log(err);
-});
-
 Fortnite.FortniteAPI()
 .then(res => {
   console.log(res);
