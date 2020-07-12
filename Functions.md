@@ -1,7 +1,5 @@
 # All examples
 
-***
-
 ```JavaScript
 const FortniteAPI = require("../index.js");
 const config = {
