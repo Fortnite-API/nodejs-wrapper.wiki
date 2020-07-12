@@ -1,6 +1,6 @@
 # *Wiki*<br> ![FortniteAPI.js](https://i.imgur.com/38Vs4w5.png)
 
-**Config**
+**Help**
 * **[Config](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Config)**
 * **[Functions](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Functions)**
 
