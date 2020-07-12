@@ -5,8 +5,9 @@
 
 **Other**
 * **[API](https://github.com/Fortnite-API/nodejs-wrapper/wiki/API)**
-* **[Language](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Language)**
 * **[AES](https://github.com/Fortnite-API/nodejs-wrapper/wiki/AES)**
+* **[Language](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Language)**
+* **[Parameters](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Parameters)**
 
 **Banners**
 * **[Banners](https://github.com/Fortnite-API/nodejs-wrapper/wiki/Banners)**
