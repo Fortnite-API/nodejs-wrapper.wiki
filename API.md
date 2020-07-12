@@ -15,7 +15,5 @@ Fortnite.FortniteAPI()
 # Result
 
 ```JSON 
-{
-  "url":"https://fortnite-api.com"
-}
+https://fortnite-api.com/
 ```
