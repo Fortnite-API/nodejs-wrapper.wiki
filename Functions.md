@@ -1,7 +1,7 @@
 # All examples
 
 ```JavaScript
-const FortniteAPI = require("../index.js");
+const FortniteAPI = require('fortnite-api-com');
 const config = {
   apikey: "API-Key",
   language: "en",
