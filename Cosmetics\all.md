@@ -1,11 +1,11 @@
-# Example Methods <br> └ **Fortnite.Cosmetics(lang)**
+# Example Methods <br> └ **Fortnite.CosmeticsList(lang)**
 * lang [String] - Language -> `"en"`
 
 
 ***
 
 ```JavaScript
-Fortnite.Cosmetics("en")
+Fortnite.CosmeticsList("en")
 .then(res => {
   console.log(res);
 }).catch(err => {
