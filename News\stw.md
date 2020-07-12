@@ -1,11 +1,11 @@
-# Example Methods <br> └ **Fortnite.NewsStw(lang)**
+# Example Methods <br> └ **Fortnite.NewsSTW(lang)**
 * lang [String] - Language -> `"en"`
 
 
 ***
 
 ```JavaScript
-Fortnite.NewsStw("en")
+Fortnite.NewsSTW("en")
 .then(res => {
   console.log(res);
 }).catch(err => {
