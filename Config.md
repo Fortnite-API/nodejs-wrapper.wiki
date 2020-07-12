@@ -16,7 +16,7 @@ npm i fortnite-api-com --save
 
 **Once you have defined the default language you are not obliged to put it in the functions.**
 > **`fortnite.Shop()` it will use the default language<br>
-> `fortnite.Shop("ja")` he will use the language "ja"**
+> `Fortnite.BRShop("ja")` he will use the language "ja"**
 
 ***
 
