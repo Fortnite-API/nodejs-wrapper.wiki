@@ -38,6 +38,27 @@ Fortnite.Language()
   console.log(err);
 });
 
+Fortnite.BRMap("en")
+.then(res => {
+  console.log(res);
+}).catch(err => {
+  console.log(err);
+});
+
+Fortnite.Playlists("en")
+.then(res => {
+  console.log(res);
+}).catch(err => {
+  console.log(err);
+});
+
+Fortnite.PlaylistsID("Playlist_DefaultSolo", "en")
+.then(res => {
+  console.log(res);
+}).catch(err => {
+  console.log(err);
+});
+
 Fortnite.Banners("en")
 .then(res => {
   console.log(res);
