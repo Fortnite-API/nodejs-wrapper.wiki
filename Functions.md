@@ -80,7 +80,6 @@ Fortnite.BRStats({name: "TFue", accountType: "epic", timeWindow:"lifetime", imag
   console.log(err);
 });
 
-
 Fortnite.BRStatsID("b9afb91df9964891bd49bfe200ae35c7", {accountType: "epic", timeWindow:"lifetime", image: "none"})
 .then(res => {
   console.log(res);
